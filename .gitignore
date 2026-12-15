@@ -1,0 +1,21 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# Backend generated files
+Backend/target/
+
+# Keep backend credentials private
+Backend/src/main/resources/application.properties
+
+# Java generated files
+*.class
+*.log
+
+# IDE files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
