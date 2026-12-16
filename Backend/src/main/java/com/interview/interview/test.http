@@ -1,5 +1,6 @@
-### Test POST API
-POST http://localhost:8080/student
+POST https://mockmate-ai-backend-e487.onrender.com/student
+Content-Type: application/json
+
 {
   "name": "Harshini",
   "course": "B.Tech",
