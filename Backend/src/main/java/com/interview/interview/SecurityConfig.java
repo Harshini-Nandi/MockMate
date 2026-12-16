@@ -31,12 +31,10 @@ public class SecurityConfig {
 
         CorsConfiguration configuration = new CorsConfiguration();
 
-        configuration.setAllowedOrigins(
-                List.of(
-                        "http://localhost:5173",
-                        "https://mockmate-ai-frontend.onrender.com"
-                )
-        );
+        configuration.setAllowedOrigins(List.of(
+    "http://localhost:5173",
+    "https://mockmateai-t2b3.onrender.com"
+));
 
         configuration.setAllowedMethods(
                 List.of("GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS")
